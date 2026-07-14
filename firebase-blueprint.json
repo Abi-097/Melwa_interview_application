@@ -1,0 +1,80 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Registered user credentials and profile details",
+      "type": "object",
+      "properties": {
+        "username": { "type": "string" },
+        "password": { "type": "string" },
+        "role": { "type": "string" },
+        "displayName": { "type": "string" },
+        "esignImage": { "type": "string" }
+      },
+      "required": ["username", "role", "displayName"]
+    },
+    "Application": {
+      "title": "Application",
+      "description": "The job interview application form details",
+      "type": "object",
+      "properties": {
+        "fullName": { "type": "string" },
+        "permanentAddress": { "type": "string" },
+        "temporaryAddress": { "type": "string" },
+        "mobilePhone": { "type": "string" },
+        "homePhone": { "type": "string" },
+        "nicNo": { "type": "string" },
+        "dateOfBirth": { "type": "string" },
+        "maritalStatus": { "type": "string" },
+        "religion": { "type": "string" },
+        "goodPhysicalCondition": { "type": "string" },
+        "previouslyEmployed": { "type": "string" },
+        "previouslyEmployedDetails": { "type": "string" },
+        "relativeEmployed": { "type": "string" },
+        "relativeName": { "type": "string" },
+        "relativeCategory": { "type": "string" },
+        "relativeRelationship": { "type": "string" },
+        "emergencyName": { "type": "string" },
+        "emergencyAddress": { "type": "string" },
+        "emergencyTelephone": { "type": "string" },
+        "emergencyRelationship": { "type": "string" },
+        "applicantSignature": { "type": "string" },
+        "applicantSignatureDate": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" },
+        "employeeType": { "type": "string" },
+        "designation": { "type": "string" },
+        "negotiatedSalaryBasic": { "type": "string" },
+        "negotiatedSalaryAllowances": { "type": "string" },
+        "recommended": { "type": "string" },
+        "sectionalManagerSignature": { "type": "string" },
+        "sectionalManagerDate": { "type": "string" },
+        "hodApproved": { "type": "string" },
+        "hodComments": { "type": "string" },
+        "hodSignature": { "type": "string" },
+        "hodSignatureDate": { "type": "string" },
+        "hrApproved": { "type": "string" },
+        "hrAllInclusiveSalary": { "type": "string" },
+        "hrStartingDate": { "type": "string" },
+        "hrProbationPeriod": { "type": "string" },
+        "hrOtherConditions": { "type": "string" },
+        "hrSignature": { "type": "string" },
+        "hrSignatureDate": { "type": "string" },
+        "mdApproved": { "type": "string" },
+        "mdSignature": { "type": "string" },
+        "mdSignatureDate": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "applications": {
+      "schema": "Application",
+      "description": "Collection storing all the interview application forms and approvals"
+    },
+    "users": {
+      "schema": "User",
+      "description": "Collection storing registered staff and user accounts"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Melwa Interview Application Portal",
+  "description": "Interactive job interview application form and workflow approval platform for Melwa Group.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
